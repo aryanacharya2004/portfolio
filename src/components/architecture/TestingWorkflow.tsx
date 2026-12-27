@@ -92,7 +92,7 @@ export const TestingWorkflow: React.FC = () => {
   return (
     <div className="space-y-6">
       {/* Interactive step strip */}
-      <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
+      <div className="grid grid-cols-1 gap-3 min-[420px]:grid-cols-2 sm:grid-cols-3 lg:grid-cols-6">
         {STEPS.map((step, index) => {
           const Icon = step.icon;
           const isActive = step.id === activeId;

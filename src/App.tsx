@@ -47,13 +47,15 @@ const AppShell: React.FC = () => {
     }
   }, [location.pathname, location.hash]);
 
-  // Lenis smooth scrolling on desktop when motion is allowed
+  // Lenis smooth scrolling on non-touch desktop when motion is allowed
   useEffect(() => {
     if (reduced) return;
+    const isCoarsePointer = window.matchMedia('(pointer: coarse)').matches;
+    if (isCoarsePointer || window.innerWidth < 1024) return;
+
     const lenis = new Lenis({
       duration: 1.05,
       smoothWheel: true,
-      touchMultiplier: 1.5,
     });
 
     let rafId = 0;

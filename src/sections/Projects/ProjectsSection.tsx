@@ -44,7 +44,7 @@ export const ProjectsSection: React.FC = () => {
 
         {/* Hero Featured Case Study: Telemedicine Platform */}
         <RevealBlock>
-          <article className="group grid gap-8 overflow-hidden rounded-3xl border border-line-strong bg-bg-secondary p-6 sm:p-8 lg:grid-cols-[1.08fr_0.92fr] lg:items-center lg:gap-12 lg:p-12">
+          <article className="group grid gap-6 overflow-hidden rounded-3xl border border-line-strong bg-bg-secondary p-4 sm:gap-8 sm:p-8 lg:grid-cols-[1.08fr_0.92fr] lg:items-center lg:gap-12 lg:p-12">
             {/* Browser Mockup */}
             <div className="perspective-1200">
               <motion.div

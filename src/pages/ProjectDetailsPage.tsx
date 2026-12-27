@@ -102,7 +102,7 @@ export const ProjectDetailsPage: React.FC = () => {
           </div>
 
           {/* Metadata Strip */}
-          <div className="grid grid-cols-2 gap-6 border-y border-line py-6 md:grid-cols-4">
+          <div className="grid grid-cols-1 gap-5 border-y border-line py-6 min-[420px]:grid-cols-2 md:grid-cols-4 md:gap-6">
             <div>
               <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-fg-subtle">
                 Role

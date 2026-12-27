@@ -128,7 +128,7 @@ export const ExperienceSection: React.FC = () => {
                           </span>
                           <span className="font-mono text-xs text-fg-subtle">{item.period}</span>
                         </div>
-                        <h3 className="font-display text-xl font-semibold text-fg sm:text-2xl">
+                        <h3 className="break-words font-display text-lg font-semibold text-fg sm:text-2xl">
                           {item.organization}
                           <span className="font-normal text-fg-muted"> — {item.role}</span>
                         </h3>

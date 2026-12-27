@@ -76,7 +76,7 @@ export const HeroSection: React.FC = () => {
     <section
       id="home"
       ref={sectionRef}
-      className="relative flex min-h-[100svh] items-center overflow-hidden pt-24 pb-16"
+      className="relative flex min-h-[100svh] items-center overflow-hidden pt-20 pb-12 sm:pt-24 sm:pb-16"
     >
       {/* Subtle architectural grid & ambient atmospheric glow */}
       <div className="pointer-events-none absolute inset-0 grid-backdrop opacity-[0.32]" aria-hidden="true" />
@@ -219,9 +219,9 @@ export const HeroSection: React.FC = () => {
             </a>
             <a
               href={`mailto:${profile.email}`}
-              className="link-underline hover:text-fg"
+              className="link-underline break-all hover:text-fg"
             >
-              <Mail className="h-3.5 w-3.5 text-accent-secondary" />
+              <Mail className="h-3.5 w-3.5 shrink-0 text-accent-secondary" />
               {profile.email}
             </a>
           </motion.div>

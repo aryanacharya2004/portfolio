@@ -6,19 +6,19 @@ export default {
     extend: {
       colors: {
         bg: {
-          DEFAULT: 'var(--color-bg)',
-          secondary: 'var(--color-bg-secondary)',
-          surface: 'var(--color-surface)',
-          elevated: 'var(--color-surface-elevated)',
+          DEFAULT: 'rgb(var(--color-bg-rgb) / <alpha-value>)',
+          secondary: 'rgb(var(--color-bg-secondary-rgb) / <alpha-value>)',
+          surface: 'rgb(var(--color-surface-rgb) / <alpha-value>)',
+          elevated: 'rgb(var(--color-surface-elevated-rgb) / <alpha-value>)',
         },
         fg: {
-          DEFAULT: 'var(--color-text)',
-          muted: 'var(--color-text-secondary)',
-          subtle: 'var(--color-text-subtle)',
+          DEFAULT: 'rgb(var(--color-text-rgb) / <alpha-value>)',
+          muted: 'rgb(var(--color-text-secondary-rgb) / <alpha-value>)',
+          subtle: 'rgb(var(--color-text-subtle-rgb) / <alpha-value>)',
         },
         accent: {
-          DEFAULT: 'var(--color-accent)',
-          secondary: 'var(--color-accent-secondary)',
+          DEFAULT: 'rgb(var(--color-accent-rgb) / <alpha-value>)',
+          secondary: 'rgb(var(--color-accent-secondary-rgb) / <alpha-value>)',
           soft: 'var(--color-accent-soft)',
         },
         line: {
@@ -32,9 +32,9 @@ export default {
         mono: ['"JetBrains Mono"', 'ui-monospace', 'SFMono-Regular', 'monospace'],
       },
       fontSize: {
-        hero: ['clamp(2.8rem, 7.2vw, 6.75rem)', { lineHeight: '0.96', letterSpacing: '-0.035em' }],
-        section: ['clamp(2rem, 4.4vw, 3.75rem)', { lineHeight: '1.05', letterSpacing: '-0.03em' }],
-        sub: ['clamp(1.25rem, 2.2vw, 1.85rem)', { lineHeight: '1.25', letterSpacing: '-0.02em' }],
+        hero: ['clamp(2.2rem, 7vw, 6.5rem)', { lineHeight: '1.02', letterSpacing: '-0.035em' }],
+        section: ['clamp(1.75rem, 4.4vw, 3.65rem)', { lineHeight: '1.08', letterSpacing: '-0.03em' }],
+        sub: ['clamp(1.2rem, 2.2vw, 1.85rem)', { lineHeight: '1.25', letterSpacing: '-0.02em' }],
       },
       boxShadow: {
         elevated: '0 24px 60px -20px rgba(0, 0, 0, 0.5)',
